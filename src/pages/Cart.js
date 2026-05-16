@@ -4,7 +4,6 @@ import { useSelector } from "react-redux";
 
 export default function Cart() {
   const cartItems = useSelector((state) => state.cartItems.list);
-  console.log(cartItems, 7);
   return (
     <div className="cart-container">
       <h2>Items in Your Cart</h2>

@@ -9,6 +9,9 @@ const store = configureStore({
     cartItems: cartReducer,
   },
   // middleWare is added to handle async actions, such as fetching data from an API. here we use the middleware key to add the apiMiddleware to the store configuration.
-  middleware: (getDefaultMiddleware) => getDefaultMiddleware().concat(apiMiddleware),
+  middleware: (getDefaultMiddleware) => [
+    ...getDefaultMiddleware(),
+    apiMiddleware,
+  ],
 });
 export default store;

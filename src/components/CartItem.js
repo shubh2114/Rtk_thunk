@@ -21,7 +21,7 @@ export default function CartItem({
         <img src={imageUrl} alt={title} />
         <div>
           <h3>{title}</h3>
-          <p>{rating} ★ ★ ★ ★</p>
+          <p>{rating.rate} ★ ★ ★ ★</p>
         </div>
       </div>
       <div className="item-price">${price}</div>
