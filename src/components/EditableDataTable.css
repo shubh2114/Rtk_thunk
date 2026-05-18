@@ -1,0 +1,332 @@
+.editable-table-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 15px;
+}
+
+.table-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Filters Section */
+.filters-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-group label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #555;
+  font-size: 13px;
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+}
+
+.salary-inputs {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  max-width: 100%; /* Ensure container does not exceed screen width */
+}
+
+.salary-inputs input {
+  flex: 1;
+  max-width: 150px; /* Adjusted to ensure better responsiveness */
+}
+
+.salary-inputs span {
+  color: #999;
+}
+
+/* Pagination Controls */
+.pagination-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.pagination-controls label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 500;
+}
+
+.pagination-controls select {
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.editable-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.editable-table thead {
+  background: #2196f3;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.editable-table th {
+  padding: 15px 12px;
+  text-align: left;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.editable-table th:hover {
+  background: #1976d2;
+}
+
+.editable-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.editable-table tbody tr:hover {
+  background: #f5f5f5;
+}
+
+.editable-table tbody tr.editing-row {
+  background: #fff3cd;
+  font-weight: 500;
+}
+
+.editable-table td {
+  padding: 12px;
+  color: #333;
+}
+
+.editable-table input[type="text"],
+.editable-table input[type="email"],
+.editable-table input[type="number"],
+.editable-table select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 2px solid #2196f3;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.editable-table input:focus,
+.editable-table select:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.2);
+}
+
+.actions-cell {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  color: #333;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn:hover:not(:disabled) {
+  background: #f5f5f5;
+  border-color: #999;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-save {
+  background: #4caf50;
+  color: white;
+  border-color: #45a049;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.btn-cancel {
+  background: #f44336;
+  color: white;
+  border-color: #da190b;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background: #da190b;
+}
+
+.btn-edit {
+  background: #2196f3;
+  color: white;
+  border-color: #0b7dda;
+}
+
+.btn-edit:hover:not(:disabled) {
+  background: #0b7dda;
+}
+
+.btn-undo {
+  background: #ff9800;
+  color: white;
+  border-color: #e68900;
+}
+
+.btn-undo:hover:not(:disabled) {
+  background: #e68900;
+}
+
+.btn-export {
+  background: #9c27b0;
+  color: white;
+  border-color: #7b1fa2;
+}
+
+.btn-export:hover {
+  background: #7b1fa2;
+}
+
+.btn-clear {
+  background: #607d8b;
+  color: white;
+  border-color: #455a64;
+}
+
+.btn-clear:hover {
+  background: #455a64;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 5px;
+}
+
+.btn.active {
+  background: #2196f3;
+  color: white;
+  border-color: #1976d2;
+}
+
+.page-info {
+  font-weight: 500;
+  color: #666;
+  margin-left: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filters-section {
+    grid-template-columns: 1fr;
+  }
+
+  .table-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .pagination-controls {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .editable-table {
+    font-size: 12px;
+  }
+
+  .editable-table th,
+  .editable-table td {
+    padding: 8px;
+  }
+
+  .btn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+}

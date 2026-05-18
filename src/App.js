@@ -1,12 +1,10 @@
-import Header from "./components/Header";
-import { Outlet } from "react-router-dom";
+import EditableDataTable from "./features/EditableDataTable";
 import "./App.css";
 
 function App() {
   return (
     <div className="App">
-      <Header />
-      <Outlet />
+      <EditableDataTable />
     </div>
   );
 }
